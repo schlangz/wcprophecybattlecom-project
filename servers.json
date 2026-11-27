@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "rendezvous": [
+    {
+      "region": "eu",
+      "address": "95.217.134.254:3478",
+      "name": "Europe (Helsinki)"
+    },
+    {
+      "region": "use",
+      "address": "45.77.144.5:3478",
+      "name": "US East (New York)"
+    },
+    {
+      "region": "usw",
+      "address": "66.42.97.39:3478",
+      "name": "US West (Los Angeles)"
+    }
+  ]
+}
