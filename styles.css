@@ -60,3 +60,36 @@ a { color: var(--accent); }
 .parts strong { display: block; color: var(--accent); }
 
 footer { margin-top: 3rem; padding-bottom: 2rem; color: var(--muted); font-size: 0.9rem; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.screenshot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.screenshot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--panel);
+}
+
+.screenshot[href]:hover { border-color: var(--accent); }
+
+@media (max-width: 520px) {
+  .gallery { grid-template-columns: 1fr; }
+}
