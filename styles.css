@@ -113,4 +113,5 @@ footer { margin-top: 3rem; padding-bottom: 2rem; color: var(--muted); font-size:
 .changelog-entry summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .changelog-entry[open] summary { border-bottom: 1px solid var(--line); }
 .changelog-entry ul { margin: 0; padding: 0.6rem 1rem 0.75rem 2rem; }
+.changelog-entry p { margin: 0; padding: 0 1rem 0.75rem; }
 .changelog-status { margin-left: 0.5rem; color: var(--muted); font-size: 0.85rem; font-weight: normal; }
