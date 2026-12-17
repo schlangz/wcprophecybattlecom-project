@@ -67,14 +67,22 @@
 
   <section id="downloads">
     <h2>Download</h2>
-    <p><a href="https://github.com/schlangz/wcprophecybattlecom-project/releases/download/v1.6/WCP_BattleCom_v1.6.zip"><strong>Download BattleCom v1.6</strong></a> (ZIP, 4.8 MB). Extract it into your game folder; README.txt inside explains the setup.</p>
-    <p><a href="https://github.com/schlangz/wcprophecybattlecom-project/releases/download/v1.6/WCP_BattleCom_Language_Packs.zip">Download the language packs</a> (ZIP, 0.4 MB, optional): translations of the in-game settings panel in German, Spanish, French, Polish, Portuguese, Russian and Chinese.</p>
+    <p><a href="https://github.com/schlangz/wcprophecybattlecom-project/releases/download/v1.7/WCP_BattleCom_v1.7.zip"><strong>Download BattleCom v1.7</strong></a> (ZIP, 4.8 MB). Extract it into your game folder; README.txt inside explains the setup.</p>
+    <p><a href="https://github.com/schlangz/wcprophecybattlecom-project/releases/download/v1.7/WCP_BattleCom_Language_Packs.zip">Download the language packs</a> (ZIP, 0.4 MB, optional): translations of the in-game settings panel in German, Spanish, French, Polish, Portuguese, Russian and Chinese.</p>
     <p>For installation instructions, configuration options and multiplayer setup, see our <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3834693819" target="_blank" rel="noopener noreferrer">BattleCom Steam Guide</a>.</p>
     <p>Join our <a href="https://discord.gg/5H3vW2STqW" target="_blank" rel="noopener noreferrer">Discord community</a> for feedback, support and multiplayer sessions.</p>
   </section>
 
   <section id="changelog">
     <h2>Changelog</h2>
+    <details class="changelog-entry">
+      <summary>v1.7 <span class="changelog-status">2026-12-17</span></summary>
+      <ul>
+        <li>Multiplayer: everyone in a session must update (compatibility 25). A player who drops out can only rejoin under the same callsign with its own token; the host checks names, saves and fire rates sent by other players; logs and crash dumps no longer contain the Windows user name or the join key.</li>
+        <li>Fixed a memory leak of about 19 MB each time the settings panel started (non-English language or language packs installed).</li>
+        <li>Damaged or hostile data files, pictures and campaign packs can no longer crash the game; the settings files are never rewritten from an unreadable original; VR restarts work reliably.</li>
+      </ul>
+    </details>
     <details class="changelog-entry">
       <summary>v1.6 <span class="changelog-status">2026-12-16</span></summary>
       <ul>
