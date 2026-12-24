@@ -114,4 +114,9 @@ footer { margin-top: 3rem; padding-bottom: 2rem; color: var(--muted); font-size:
 .changelog-entry[open] summary { border-bottom: 1px solid var(--line); }
 .changelog-entry ul { margin: 0; padding: 0.6rem 1rem 0.75rem 2rem; }
 .changelog-entry p { margin: 0; padding: 0 1rem 0.75rem; }
+/* a section heading above its list: close to its own list, apart from what is before it */
+.changelog-entry p:has(+ ul) { padding: 0.75rem 1rem 0; }
+.changelog-entry p + ul { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+.changelog-entry p + ul:last-child { padding-bottom: 0.75rem; }
+.changelog-entry p + ul + p:last-child { padding-top: 0.75rem; }
 .changelog-status { margin-left: 0.5rem; color: var(--muted); font-size: 0.85rem; font-weight: normal; }
